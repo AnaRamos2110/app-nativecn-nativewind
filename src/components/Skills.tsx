@@ -10,9 +10,7 @@ export function Skills(){
             <View className="flex-row w-full flex-wrap gap-3">
                 {
                     SKILLS.map( (skill) =>(
-                        <>
                             <Badge key={skill.name} label={skill.name} icon={skill.icon} />
-                        </>
                     ))
                 }
             </View>

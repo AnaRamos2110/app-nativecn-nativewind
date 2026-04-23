@@ -6,14 +6,14 @@ export function User(){
         <View className="items-center">
             <Avatar className="w-32 h-32 border-4 border-gray-300">
                 {/* <AvatarImage source={{uri:"https://github.com/fernandojsilvasenac.png"}}/> */}
-                <AvatarImage source={require("@/assets/fernandojsilvasenac.png")}/>
+                <AvatarImage source={require("@/assets/anaramos2110.png")}/>
                 <AvatarFallback>FJS</AvatarFallback>
             </Avatar>
             <Text className="text-white font-bold text-2xl mt-4">
-                Fernando J Silva
+                Ana B. Ramos da Silva
             </Text>
             <Text className="text-gray-400 text-lg">
-                @fernandojsilvasenac
+                @AnaRamos2110
             </Text>
         </View>
     )
